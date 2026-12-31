@@ -1,0 +1,6 @@
+[build]
+public_url = "./"
+locked = true
+
+[serve]
+port = 5173

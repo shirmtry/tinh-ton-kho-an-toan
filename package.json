@@ -2,13 +2,10 @@
   "name": "tinh-ton-kho-an-toan",
   "version": "1.0.0",
   "private": true,
-  "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
-    "preview": "vite preview --host"
-  },
-  "devDependencies": {
-    "vite": "^6.2.0"
+    "dev": "trunk serve",
+    "build": "trunk build --release",
+    "preview": "trunk serve --release --port 4173",
+    "test": "cargo test --locked"
   }
 }
